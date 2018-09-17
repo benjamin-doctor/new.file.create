@@ -90,3 +90,4 @@
 2018-09-13 14:43:07 +0000 - improve function
 2018-09-15 17:33:52 +0000 - update code
 2018-09-15 19:28:37 +0000 - update docs
+2018-09-17 15:34:04 +0000 - improve function
